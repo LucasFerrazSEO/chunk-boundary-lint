@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # chunk-boundary-lint
 
@@ -20,6 +20,8 @@ inteira de uma vez. Roda localmente, só com a biblioteca padrão do Python.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -113,6 +115,24 @@ mas diferente, do heading.
 
 Generalização da checagem de fronteira de chunk usada desde 2026 no
 processo editorial de [lucasferrazseo.com](https://lucasferrazseo.com).
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é chunking?](https://lucasferrazseo.com/glossario/chunking/) (verbete do glossário da Lucas Ferraz SEO): como o texto é dividido em pedaços que a IA busca antes de responder e como escrever cada parágrafo.
+- [Chunking de conteúdo para IA sem fatiar o texto](https://lucasferraz.com/blog/passagem-citavel-e-chunking/) (artigo no lucasferraz.com): por que a passagem que se sustenta sozinha importa mais do que fatiar o texto para a IA.
+- [O que é RAG (Retrieval-Augmented Generation)?](https://lucasferrazseo.com/glossario/rag-retrieval-augmented-generation/) (verbete do glossário da Lucas Ferraz SEO): como funciona a técnica que faz a IA buscar fontes antes de responder, e os limites dela.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [citability-lint](https://github.com/LucasFerrazSEO/citability-lint): CLI que aponta o que impede um trecho de ser citado pela busca com IA.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI que confere a hierarquia de headings: H1 único, sem nível pulado, sem heading vazio.
+- [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt): CLI que aponta seis construções estruturais comuns em texto em português gerado por máquina.
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI que transforma uma URL no markdown limpo que um crawler de IA lê sem JavaScript.
+- [geo-lint-action](https://github.com/LucasFerrazSEO/geo-lint-action): GitHub Action que roda verificações de GEO de código aberto nos pull requests.
 
 ## Como contribuir
 
