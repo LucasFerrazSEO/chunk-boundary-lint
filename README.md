@@ -16,8 +16,27 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 Its heuristics are specific to Brazilian Portuguese text: the connective
 list, the stopwords and the report are all in Portuguese.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line chunk boundary linter for HTML sections (RAG chunking check) |
+| Who it is for | Editors of Brazilian Portuguese web content and teams that block publishing in CI/CD |
+| Problem it solves | A section whose first paragraph depends on the previous one makes no sense when RAG retrieves that section alone |
+| What it checks | Opening connective that depends on earlier text, answer-first (the first paragraph picks up a term from its own heading) |
+| Input | HTML file with H2/H3 headings |
+| Output | Terminal report, exit code 1 on any warning with `--strict` |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally |
+| Report language | Brazilian Portuguese (heuristics specific to Brazilian Portuguese text) |
+| Limitations | Covers only Brazilian Portuguese and HTML with H2/H3 headings, and answer-first is a word-stem heuristic that can flag false positives |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Installation](#installation)

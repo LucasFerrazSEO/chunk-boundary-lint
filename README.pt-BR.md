@@ -13,8 +13,27 @@ inteira de uma vez. Roda localmente, só com a biblioteca padrão do Python.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Linter de linha de comando de fronteira de chunk nas seções do HTML (checagem de chunking para RAG) |
+| Para quem é | Editores de conteúdo web em português do Brasil e equipes que barram a publicação no CI/CD |
+| Problema que resolve | Seção cujo primeiro parágrafo depende do anterior perde o sentido quando o RAG recupera só aquela seção |
+| O que verifica | Conectivo de abertura que depende do texto anterior, answer-first (o primeiro parágrafo retoma um termo do próprio heading) |
+| Entrada | Arquivo HTML com headings H2/H3 |
+| Saída | Relatório no terminal, código de saída 1 com qualquer aviso no modo `--strict` |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente |
+| Idioma do relatório | Português do Brasil (heurísticas próprias do texto em português do Brasil) |
+| Limitações | Cobre só português do Brasil e HTML com headings H2/H3, e o answer-first é uma heurística por radical que pode gerar falso positivo |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Instalação](#instalação)
