@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "chunk-boundary-lint"
+abstract: "Chunking linter for AI search and RAG: checks whether the first paragraph of each H2 or H3 section still makes sense when extracted out of context. Brazilian Portuguese heuristics. Python CLI by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/chunk-boundary-lint"
+url: "https://lucasferrazseo.com/glossario/chunking/"
+keywords:
+  - ai-search
+  - chunking
+  - cli
+  - content-audit
+  - generative-engine-optimization
+  - geo
+  - linter
+  - portuguese
+  - python
+  - rag
+  - retrieval-augmented-generation

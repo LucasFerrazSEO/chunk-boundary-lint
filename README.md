@@ -11,6 +11,8 @@ the context of the rest of the page. That is how RAG and generative
 answers usually consume content, section by section, not the whole page
 at once. It runs locally with the Python standard library only.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 Its heuristics are specific to Brazilian Portuguese text: the connective
 list, the stopwords and the report are all in Portuguese.
 

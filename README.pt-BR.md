@@ -11,6 +11,8 @@ seção, fora do contexto do resto da página. É o jeito como RAG e resposta
 generativa costumam consumir conteúdo, seção por seção, não a página
 inteira de uma vez. Roda localmente, só com a biblioteca padrão do Python.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

@@ -12,6 +12,8 @@ como RAG y las respuestas generativas suelen consumir el contenido, sección
 por sección, no la página entera de una vez. Se ejecuta localmente solo con
 la biblioteca estándar de Python.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 Sus heurísticas son específicas para textos en portugués de Brasil: la
 lista de conectores, las stopwords y el informe están todos en portugués.
 
