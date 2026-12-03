@@ -32,7 +32,7 @@ lista de conectores, las stopwords y el informe están todos en portugués.
 | Idioma del informe | Portugués de Brasil (heurísticas propias del texto en portugués de Brasil) |
 | Limitaciones | Solo cubre portugués de Brasil y HTML con encabezados H2/H3, y el answer-first es una heurística por raíz de palabra que puede dar falsos positivos |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido

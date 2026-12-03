@@ -31,7 +31,7 @@ list, the stopwords and the report are all in Portuguese.
 | Report language | Brazilian Portuguese (heuristics specific to Brazilian Portuguese text) |
 | Limitations | Covers only Brazilian Portuguese and HTML with H2/H3 headings, and answer-first is a word-stem heuristic that can flag false positives |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
