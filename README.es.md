@@ -17,8 +17,27 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 Sus heurísticas son específicas para textos en portugués de Brasil: la
 lista de conectores, las stopwords y el informe están todos en portugués.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Linter en línea de comandos de fronteras de chunk en las secciones del HTML (revisión de chunking para RAG) |
+| Para quién es | Editores de contenido web en portugués de Brasil y equipos que bloquean la publicación en CI/CD |
+| Problema que resuelve | Una sección cuyo primer párrafo depende del anterior pierde el sentido cuando el RAG recupera solo esa sección |
+| Qué verifica | Conector inicial que depende del texto anterior, answer-first (el primer párrafo retoma un término de su propio encabezado) |
+| Entrada | Archivo HTML con encabezados H2/H3 |
+| Salida | Informe en la terminal, código de salida 1 ante cualquier advertencia con `--strict` |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente |
+| Idioma del informe | Portugués de Brasil (heurísticas propias del texto en portugués de Brasil) |
+| Limitaciones | Solo cubre portugués de Brasil y HTML con encabezados H2/H3, y el answer-first es una heurística por raíz de palabra que puede dar falsos positivos |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Instalación](#instalación)
