@@ -11,7 +11,7 @@ the context of the rest of the page. That is how RAG and generative
 answers usually consume content, section by section, not the whole page
 at once. It runs locally with the Python standard library only.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 Its heuristics are specific to Brazilian Portuguese text: the connective
 list, the stopwords and the report are all in Portuguese.
@@ -31,7 +31,7 @@ list, the stopwords and the report are all in Portuguese.
 | Report language | Brazilian Portuguese (heuristics specific to Brazilian Portuguese text) |
 | Limitations | Covers only Brazilian Portuguese and HTML with H2/H3 headings, and answer-first is a word-stem heuristic that can flag false positives |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -145,11 +145,9 @@ editorial process of [lucasferrazseo.com](https://lucasferrazseo.com).
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é chunking?](https://lucasferrazseo.com/glossario/chunking/) (glossary entry, Lucas Ferraz SEO): how text is split into pieces that AI retrieves before answering, and how to write each paragraph.
 - [Chunking de conteúdo para IA sem fatiar o texto](https://lucasferraz.com/blog/passagem-citavel-e-chunking/) (article on lucasferraz.com): why a passage that stands on its own matters more than chopping the text into pieces for AI.
-- [O que é RAG (Retrieval-Augmented Generation)?](https://lucasferrazseo.com/glossario/rag-retrieval-augmented-generation/) (glossary entry, Lucas Ferraz SEO): how the technique that makes AI fetch sources before answering works, and its limits.
 
 ## Related repositories
 

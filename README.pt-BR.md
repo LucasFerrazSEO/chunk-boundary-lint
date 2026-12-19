@@ -11,7 +11,7 @@ seção, fora do contexto do resto da página. É o jeito como RAG e resposta
 generativa costumam consumir conteúdo, seção por seção, não a página
 inteira de uma vez. Roda localmente, só com a biblioteca padrão do Python.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil (heurísticas próprias do texto em português do Brasil) |
 | Limitações | Cobre só português do Brasil e HTML com headings H2/H3, e o answer-first é uma heurística por radical que pode gerar falso positivo |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -139,11 +139,9 @@ processo editorial de [lucasferrazseo.com](https://lucasferrazseo.com).
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é chunking?](https://lucasferrazseo.com/glossario/chunking/) (verbete do glossário da Lucas Ferraz SEO): como o texto é dividido em pedaços que a IA busca antes de responder e como escrever cada parágrafo.
 - [Chunking de conteúdo para IA sem fatiar o texto](https://lucasferraz.com/blog/passagem-citavel-e-chunking/) (artigo no lucasferraz.com): por que a passagem que se sustenta sozinha importa mais do que fatiar o texto para a IA.
-- [O que é RAG (Retrieval-Augmented Generation)?](https://lucasferrazseo.com/glossario/rag-retrieval-augmented-generation/) (verbete do glossário da Lucas Ferraz SEO): como funciona a técnica que faz a IA buscar fontes antes de responder, e os limites dela.
 
 ## Repositórios relacionados
 
